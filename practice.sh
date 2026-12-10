@@ -8,12 +8,12 @@
 #age=$2
 #echo "Heello $name ! You are $age years old"
 
-#Servername=$1
-#IPaddress=$2
-#environement=$3
-#echo "Server name:  $Servername"
-#echo "Ipaddress : $IPaddress"
-#echo "Env : $environement"
+Servername=$1
+IPaddress=$2
+environement=$3
+echo "Server name:  $Servername"
+echo "Ipaddress : $IPaddress"
+echo "Env : $environement"
 
 
 #read -p "Projectname : " Project_name
@@ -37,14 +37,14 @@
 
 
 
-read -p "Source Directory : " Sourcedirectory
-read -p "Backup Directory : " BackupDirectory
-read -p "Backup Filename : " BackupFilename
+#read -p "Source Directory : " Sourcedirectory
+#read -p "Backup Directory : " BackupDirectory
+#read -p "Backup Filename : " BackupFilename
 
-echo "=============================="
-echo "Backup Configuration"
-echo "=============================="
-echo "Source Directory : $Sourcedirectory"
-echo "Backup Directory : $BackupDirectory"
-echo "Backup Filename  : $BackupFilename"
-echo "Backup details recorded successfully!"
+#echo "=============================="
+#echo "Backup Configuration"
+#echo "=============================="
+#echo "Source Directory : $Sourcedirectory"
+#echo "Backup Directory : $BackupDirectory"
+#echo "Backup Filename  : $BackupFilename"
+#echo "Backup details recorded successfully!"

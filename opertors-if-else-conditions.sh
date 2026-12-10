@@ -1,0 +1,138 @@
+#!/bin/bash
+
+#file="demo.sh"
+#if [ -e "$file" ];
+#then
+#    echo "if file not exists create it"
+#else:
+#    touch "$file"
+#fi    
+
+#1--------
+#cpu_usage=85
+#if [ "$cpu_usage" -ge 90 ];
+#then
+#     echo "CRITICAL: CPU usage is very high"
+#elif [ "$cpu_usage" -ge 75 ] && [ "$cpu_usage" -lt 90 ];
+#then
+#     echo "WARNING: CPU usage is high"	
+#else
+#     echo "OK: CPU usage is normal"
+#fi
+
+#2..    
+#free_space=15
+#if [ "$free_space" -le 10 ];
+#then
+#    echo "CRITICAL: Disk space is very low"
+#elif [ "$free_space" -ge 10 ]  && [ "$free_space" -le 20 ] ;
+#then
+#     echo "WARNING: Disk space is getting low"	
+#elif [ "$free_space" -gt 20 ];
+#then 
+#     echo "OK: Disk space is sufficient"
+#fi
+
+#3..
+
+#environment="staging"
+#if [ "$environment" = "production" ];
+#then
+#     echo "Deploying application to PRODUCTION environement"
+#elif [ "$environment" = "staging" ];     
+#then 
+#     echo "Deploying application to STAGING environment"
+#elif [ "$environment" = "development"  ];
+#then 
+#    echo "Deploying application to DEVELOPMENT environment"   
+#else
+#    echo "ERROR: Invalid environment specified"
+#fi   
+
+#4..username="admin"
+#password="Linux@123"
+#if [ -n "$username" ] && [ -n "$password" ];        
+#then
+#    echo "SUCCESS: Username and password provided"
+#elif [ -z "$username" ]; 
+#then
+#    echo "ERROR: Username is missing"
+#elif [ -z "$password" ];
+#then
+#    echo "ERROR: Password is missing"
+#else
+#    echo "ERROR: Invalid input"           
+#fi  
+
+#| -z | Checks whether a string is empty |
+#| -n | Checks whether a string is not empty |
+
+#5..
+#memory_usage=85
+#if [ "$memory_usage" -ge 90 ];
+#then
+#    echo "CRITICAL: Memory usage is very high"
+#elif [ "$memory_usage" -ge 75 ] && [ "$memory_usage" -lt 90 ];
+#then
+#    echo "WARNING: Memory usage is high"
+#elif [ "$memory_usage" -ge 50 ] && [ "$memory_usage" -lt 75 ];
+#then
+#    echo "INFO: Memory usage is moderate"
+#elif [ "$memory_usage" -lt 50 ];    
+#then 
+#    echo "OK: Memory usage is normal"
+#fi
+
+ #6..    
+#config_file="/etc/ssh/sshd_config"
+#if [ ! -f "$config_file" ];
+#then
+#    echo "ERROR: Configuration file not found"
+#elif [ -f "$config_file" ] && [ ! -r "$config_file" ];   
+#then 
+#    echo "	ERROR: Configuration file is not readable"
+#elif [ -f "$config_file" ]  && [ -r "$config_file" ] && [ ! -w "$config_file" ];
+#then 
+#    echo "WARNING: Configuration file is read-only"
+#elif [ f "$config_file" ] && [  -r  "$config_file" ] && [ -w  "$config_file" ];
+#then 
+#    echo "SUCCESS: Configuration file permissions are correct"
+#fi
+
+#Check	Operator	Result
+#File does not exist	! -f	
+#File exists and is unreadable	-f && ! -r
+#File exists, readable but not writable	-f && -r && ! -w	
+#File exists, readable and writable	-f && -r && -w
+
+#Important concepts learned
+#- -f: Checks for a regular file.
+#- -r: Checks read permission.
+#- -w: Checks write permission.
+#- !: Negates a condition.
+#- &&: Both conditions must be true.
+
+
+## 7..
+#backup_dir="/tmp/devops_backup"
+#if [ ! -d "$backup_dir" ];
+#then
+#    echo "WARNING: Backup directory not found"
+#    mkdir -p  "$backup_dir"
+#    if [ -d "$backup_dir" ];
+#    then
+#        echo "SUCCESS: Backup directory created"
+#    else
+#        echo "ERROR: Failed to create backup directory"
+#    fi    
+#else
+#    echo "SUCCESS: Backup directory already exists"
+#fi      
+
+#o/p is 2 lines
+#WARNING: Backup directory not found
+#SUCCESS: Backup directory created
+
+
+  #8....   
+

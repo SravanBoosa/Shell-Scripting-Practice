@@ -55,27 +55,27 @@
 
 #4.Log analysis using tail and wc
 
-LOG_FILE="/home/sravan/application.log"
+#LOG_FILE="/home/sravan/application.log"
 
-if [ -f "$LOG_FILE" ]; 
-then
+#if [ -f "$LOG_FILE" ]; 
+#then
 
-    COUNT=$(wc -l < "$LOG_FILE")  #Counts the number of lines.
+#    COUNT=$(wc -l < "$LOG_FILE")  #Counts the number of lines.
+#
+#    if [ "$COUNT" -gt 50 ]; 
+#    then
+#        echo "WARNING: Application log contains more than 50 lines"
 
-    if [ "$COUNT" -gt 50 ]; 
-    then
-        echo "WARNING: Application log contains more than 50 lines"
+ #   elif [ "$COUNT" -le 50 ]; 
+ #   then
+ #       echo "OK: Application log size is within expected limits"
 
-    elif [ "$COUNT" -le 50 ]; 
-    then
-        echo "OK: Application log size is within expected limits"
+  #  fi
 
-    fi
+#else
+#    echo "ERROR: Log file not found"
 
-else
-    echo "ERROR: Log file not found"
-
-fi
+#fi
 
 
      	     
