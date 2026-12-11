@@ -119,7 +119,7 @@
 #then
 #    echo "WARNING: Backup directory not found"
 #    mkdir -p  "$backup_dir"
-#    if [ -d "$backup_dir" ];
+#    if [ -d  "$backup_dir" ];
 #    then
 #        echo "SUCCESS: Backup directory created"
 #    else
@@ -133,6 +133,47 @@
 #WARNING: Backup directory not found
 #SUCCESS: Backup directory created
 
+#8....   
+#You are monitoring a Linux web server. Your responsibility is to verify whether both SSH and Apache services are running.
 
-  #8....   
+ssh_status="active"
+apache_status="inactive"
 
+#if [ "$ssh_status" = active ] && [ "$apache_status" = active ];
+#then
+#    echo "SUCCESS: SSH and Apache services are running"
+#elif [ "$ssh_status" != active ] ;
+#then
+#    echo "CRITICAL: SSH service is not running"
+#elif [ "$apache_status" != active ] ;   
+#then
+#    echo "WARNING: Apache service is not running"
+#else
+#    echo "ERROR: Unknown service status"
+#fi
+#One improvement: for Apache, you could use != active instead of = inactive. This also catches unexpected values such as failed or unknown.
+
+#9..
+username="devopsuser"
+#echo "id "$username""
+#if  id "$username"   #Hint: id is a Linux command, not a string or file condition.
+#then
+#    echo "SUCCESS: Linux user exists"
+   
+#    home_dir=$(eval echo "~$username")
+
+#   if [ -d "$home_dir" ];
+#    then
+#        echo "SUCCESS: User home directory exists"
+#    else
+#        echo "WARNING: User home directory is missing"
+#    fi
+#else
+#    echo "ERROR: Linux user does not exist"    
+#fi  
+
+
+#oimp hint Execute id "$username". if id "username"..id is a Linux command, not a string comparison or file test.
+
+
+#10.
