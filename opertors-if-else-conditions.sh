@@ -136,8 +136,8 @@
 #8....   
 #You are monitoring a Linux web server. Your responsibility is to verify whether both SSH and Apache services are running.
 
-ssh_status="active"
-apache_status="inactive"
+#ssh_status="active"
+#apache_status="inactive"
 
 #if [ "$ssh_status" = active ] && [ "$apache_status" = active ];
 #then
@@ -154,7 +154,7 @@ apache_status="inactive"
 #One improvement: for Apache, you could use != active instead of = inactive. This also catches unexpected values such as failed or unknown.
 
 #9..
-username="devopsuser"
+#username="devopsuser"
 #echo "id "$username""
 #if  id "$username"   #Hint: id is a Linux command, not a string or file condition.
 #then
@@ -177,3 +177,47 @@ username="devopsuser"
 
 
 #10.
+#AWS_ENV=""
+#if [ -z "$AWS_ENV" ] && [ "$"AWS_ENV = empty ];
+#then
+#    echo "ERROR: AWS environment is not configured"
+#elif [ "$"AWS_ENV = production ];
+#then
+#    echo "SUCCESS: Production environment selected"
+#elif [ "$"AWS_ENV = staging ];  
+#then
+#    echo "SUCCESS: Staging environment selected"
+#else
+#    echo "ERROR: Invalid AWS environment"
+#fi        
+
+#Use only -z "$AWS_ENV"  
+#-z "$AWS_ENV" already checks whether the variable is empty  
+#You don't need && or a second condition.
+
+#11.monitoring a Linux server used by a DevOps team
+#cpu_usage=85
+#memory_usage=92
+#if [ "$cpu_usage" -ge 90 ]  || [ "$memory_usage" -ge 90 ];    
+#then
+#    echo "CRITICAL: High server resource utilization"
+#elif [ "$cpu_usage" -ge 75 ]  || [ "$memory_usage" -ge 75 ];   
+#then
+#    echo "WARNING: Server resource utilization is high"
+#else
+#    echo "OK: Server resource utilization is normal"
+#fi
+
+#12.monitoring disk usage on a Linux server.
+#disk_usage=88
+#if [ "$disk_usage" -ge 90 ];
+#then
+#    echo "CRITICAL: Disk usage is critically high"
+#elif [ "$disk_usage" -ge 80 ];
+#then
+#    echo "WARNING: Disk usage is high"          
+#else
+#    echo "OK: Disk usage is normal"
+#fi
+
+#13.
