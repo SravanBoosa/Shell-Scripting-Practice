@@ -63,7 +63,44 @@
 
  #Ex- o/p Found log file: /home/sravan/shell-scripting-practice/logs/access.log
         	     
-#6.
+#6.validate application log files in a directory using basename
+
+# for file in /home/sravan/shell-scripting-practice/logs/*.log
+# do
+#    if [ -f "$file" ];	
+#    then
+#         echo "Log file exists: $(basename "$file")"
+#     else
+#          echo "Log file missing: $(basename "$file")"
+#    fi
+# done   
+
+#7.checking important directories on a Linux server.also use dirname command to get the parent directory of the file.
+# for dir in  /opt/app /var/log /etc/nginx /home/sravan
+# do 
+#   if [  -d "$dir" ];	
+#   then
+# 	  echo "Directory Exists: $dir"
+#   else
+# 	  echo "Directory Missing: $dir"
+#   fi
+# done
+
+#8. Check mount Points on a Linux server using a for loop and the df command.
+# threshold=80
+# for mount in / /home /var
+# do
+#   echo "Checking usage for mount: $mount"
+#    df -h "$mount"
+# done  
+
+#Q9 – Disk usage threshold monitoring
+threshold=80
+for mount in / /home /var
+do
+  	
+   
+
 
 
 
