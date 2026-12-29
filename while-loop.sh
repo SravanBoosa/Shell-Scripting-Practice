@@ -86,6 +86,30 @@
 # done
 # echo "Service monitoring completed."      
 
+#9.Production-style service monitoring
+
+# attempt=1
+# while [ "$attempt" -le 3 ]
+# do
+   
+#    status=$(systemctl is-active nginx)
+#    if [ "$status" = "active" ];
+#    then
+#         echo "Nginx service is running."
+#         break
+#     else 
+#         echo "Nginx service is not running. Attempt: $attempt"
+#     fi 
+#     ((attempt++))
+# done
+
+# if [ "$attempt" -gt 3 ]
+# then
+#     echo "ERROR: Nginx service is still down after 3 attempts."
+# fi
+
+    
+
 
 	   
 
