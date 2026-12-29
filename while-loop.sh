@@ -45,16 +45,50 @@
 # echo "Service monitoring completed."
 
 #6.
-retry=1
-while [ "$retry" -le 3 ]
-do
-    if [ "$retry" -eq 3 ];
-    then
-         echo "Application retry attempt: $retry"
-         ((retry++))  
-    fi
-done  
-echo "ERROR: Application is still not responding after 3 attempts."
+# retry=1
+# while [ "$retry" -le 3 ]
+# do
+#    echo "Application retry attempt: $retry"
+     
+#     if [ "$retry" -eq 3 ];
+#     then
+#         echo "This is the final retry attempt."
+#    else
+#        echo "Application retry attempt: $retry"
+#    fi   
+#     ((retry++))     
+# done  
+# echo "ERROR: Application is still not responding after 3 attempts."
+
+#7.
+# check=1
+# while [ "$check" -le 3 ]
+# do
+#    if [  -f "application.log"  ];
+#    then
+#        echo "Application log file found"
+#    else
+#         echo "Application log file not found. Check attempt: $check"
+#    fi
+#  ((check++))   
+# done
+# echo "Log file monitoring completed"
+
+#8.
+# attempt=1
+# while [ "$attempt" -le 3 ]
+# do
+#     echo "Checking application service... Attempt: $attempt"
+#     if [ "$attempt" -eq 3 ]; then
+#         echo "Final service check attempt."
+#     fi
+#     ((attempt++))  
+# done
+# echo "Service monitoring completed."      
+
+
+	   
+
 
 
 
